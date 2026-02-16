@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  
+ 
+  <meta charset="UTF-8">
+  <title>রমাদান প্ল্যানার ২০২৬</title>
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="রমাদান প্ল্যানার ২০২৬">
+  <meta property="og:description" content="রমাদানের সেহরি, ইফতার ও গুরুত্বপূর্ণ সময়সূচী সহজে দেখুন।">
+  <meta property="og:image" content="https://i.ibb.co.com/Q7Zr8M7w/Shadhin.png">
+  <meta property="og:url" content="https://ramadan.vercel.app">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Preview -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="রমাদান প্ল্যানার ২০২৬">
+  <meta name="twitter:description" content="রমাদানের সেহরি, ইফতার ও গুরুত্বপূর্ণ সময়সূচী সহজে দেখুন।">
+  <meta name="twitter:image" content="https://i.ibb.co.com/Q7Zr8M7w/Shadhin.png">
+
+  
+  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>রমজান লাইভ প্ল্যানার ২০২৬</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@100;300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg-gradient: linear-gradient(135deg, #0F2027 0%, #203A43 50%, #2C5364 100%);
+  --card-bg: rgba(255, 255, 255, 0.08);
+  --accent-gold: #F2C94C;
+  --text-light: #ffffff;
+  --text-muted: #a8b2b6;
+  --success: #27ae60;
+  --progress-bg: rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Hind Siliguri', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-light);
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-weight: 100; /* ডিফল্ট ফন্ট ওয়েট ১০০ */
+}
+
+/* Container Setup */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 20px 80px 20px; 
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ================= HERO CARD STYLE ================= */
+.hero-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 24px;
+  padding: 25px 20px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  margin-bottom: 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(242, 201, 76, 0.05) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hero-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.app-title {
+  font-size: 31px;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+  letter-spacing: 1px;
+  color: var(--accent-gold);
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.clock-display {
+  font-size: 20px;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+  color: #ffffff;
+  margin: 5px 0 5px 0; /* মার্জিন একটু কমানো হয়েছে নিচের টেক্সটের জন্য */
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+/* নতুন লোকেশন ব্যাজ স্টাইল - ফেজ এর মত */
+.location-badge {
+  font-size: 12px;
+  color: var(--accent-gold);
+  border: 1px solid rgba(242, 201, 76, 0.3);
+  background: rgba(242, 201, 76, 0.15);
+  padding: 2px 8px;
+  border-radius: 12px;
+  display: inline-block;
+  font-weight: 100; /* নরমাল টেক্সট ১০০ */
+  margin-bottom: 10px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+}
+
+.divider {
+  height: 30px;
+  background: rgba(255,255,255,0.1);
+}
+
+.hero-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.hero-icon {
+  width: 18px;
+  height: 18px;
+  fill: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.date-display {
+  font-size: 15px;
+  color: var(--text-muted);
+  font-weight: 100; /* নরমাল টেক্সট ১০০ */
+  margin-top: -20px;
+}
+
+.roza-day {
+  font-size: 18px;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+  color: #fff;
+}
+
+.phase-pill {
+  font-size: 12px;
+  color: var(--accent-gold);
+  border: 1px solid rgba(242, 201, 76, 0.3);
+  background: rgba(242, 201, 76, 0.15);
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-top: 4px;
+  display: inline-block;
+  margin-top: -5px;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+}
+
+/* Main Card (Countdown) */
+.card {
+  background: var(--card-bg);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  padding: 25px;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.countdown-label {
+  text-align: center;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+  font-weight: 100;
+}
+
+.countdown {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+  color: var(--success);
+  margin-bottom: 15px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(39, 174, 96, 0.3);
+}
+
+/* Progress Section */
+.progress-wrapper {
+  margin-bottom: 20px;
+}
+
+.progress-container {
+  height: 8px;
+  background: var(--progress-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent-gold), #F2994A);
+  transition: width 1s linear;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(242, 201, 76, 0.5);
+}
+
+.progress-text {
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-light);
+  opacity: 0.9;
+  font-weight: 100; /* নরমাল টেক্সট ১০০ */
+}
+
+/* Times Grid */
+.times {
+  display: flex;
+  justify-content: space-around;
+  font-size: 15px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 15px;
+}
+
+.time-box {
+  text-align: center;
+}
+.time-box span {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  font-weight: 100;
+}
+.time-box strong {
+  font-size: 18px;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+  color: var(--text-light);
+}
+
+/* Month & Calendar */
+.month-section {
+  margin-top: 5px;
+  padding: 0 5px;
+  margin-bottom: 20px; 
+}
+.section-title {
+  font-size: 13px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-muted);
+  font-weight: 100;
+}
+.month-fill {
+  height: 6px;
+  background: var(--success);
+  width: 0%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+/* ================= NEW ACCORDION TABLE STYLE ================= */
+.accordion-wrapper {
+  margin-bottom: 20px;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.accordion-btn {
+  background: rgba(242, 201, 76, 0.1);
+  color: var(--accent-gold);
+  cursor: pointer;
+  padding: 15px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 15px;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s;
+}
+
+.accordion-btn:hover {
+  background: rgba(242, 201, 76, 0.2);
+}
+
+.accordion-btn::after {
+  content: '▼'; 
+  font-size: 12px;
+  transition: transform 0.3s;
+}
+
+.accordion-btn.active::after {
+  transform: rotate(180deg);
+}
+
+.accordion-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* Table Style */
+.cal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* হেডার ফন্ট বোল্ড (800) */
+.cal-table th {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--accent-gold);
+  padding: 12px 5px;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* সাধারণ সেল ফন্ট লাইট (100) */
+.cal-table td {
+  padding: 10px 5px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  color: rgba(255,255,255,0.9);
+  font-weight: 100; /* নরমাল টেক্সট ১০০ */
+}
+
+/* সময়গুলো বোল্ড (800) রাখার জন্য ক্লাস */
+.cal-table td.time-bold {
+    font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+}
+
+.cal-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ১০ দিনের কালার বিভাজন ক্লাস */
+.row-phase-odd {
+    background: rgba(0, 255, 255, 0.03); 
+}
+
+.row-phase-even {
+    background: rgba(242, 201, 76, 0.08); 
+}
+
+/* বর্তমান দিনের হাইলাইট */
+.cal-table tr.current-day-row {
+  background: rgba(39, 174, 96, 0.3) !important;
+  border-left: 3px solid var(--success);
+}
+.cal-table tr.current-day-row td {
+  color: #fff;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+}
+
+/* ================= END ACCORDION STYLE ================= */
+
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.day-box {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.3);
+  transition: all 0.3s;
+  font-weight: 100; /* নরমাল টেক্সট ১০০ */
+}
+
+.day-box.active {
+  background: var(--accent-gold);
+  color: #0F2027;
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(242, 201, 76, 0.4);
+  z-index: 2;
+}
+
+.day-box.passed {
+  background: rgba(39, 174, 96, 0.2);
+  color: #27ae60;
+  border: 1px solid rgba(39, 174, 96, 0.3);
+}
+
+/* Smart Note Animation (Improved) */
+.notes {
+  margin-top: auto;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  border-left: 0px solid var(--accent-gold);
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 20px;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  font-weight: 100;
+}
+
+.note-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 14px;
+  background-color: var(--accent-gold);
+  margin-left: 5px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+
+/* Footer Copyright */
+.footer-copyright {
+  text-align: center;
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  margin-top: 10px;
+  padding-bottom: 10px;
+  font-weight: 100;
+}
+.footer-copyright a {
+  color: var(--accent-gold);
+  text-decoration: none;
+  font-weight: 100; /* বোল্ড টেক্সট ৮০০ */
+  transition: color 0.3s;
+}
+.footer-copyright a:hover {
+  color: white;
+}
+
+/* ================= SHARE BUTTON & MODAL CSS ================= */
+.share-container-bottom { 
+  position: fixed; 
+  bottom: 30px; 
+  right: 25px; 
+  z-index: 999; 
+}
+.share-btn { 
+  width: 56px; 
+  height: 56px; 
+  border-radius: 50%; 
+  background: #006a4e; 
+  border: 2px solid rgba(255,255,255,0.1); 
+  color: white; 
+  cursor: pointer; 
+  box-shadow: 0 0px 1px rgba(0,0,0,0.4); 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  transition: transform 0.3s, background 0.3s; 
+}
+.share-btn:hover { 
+  transform: scale(1.1) rotate(90deg); 
+  background: #008f68; 
+}
+.share-btn svg { 
+  width: 24px; 
+  height: 24px; 
+  fill: none; 
+  stroke: white; 
+  stroke-width: 2; 
+  stroke-linecap: round; 
+  stroke-linejoin: round; 
+}
+
+/* Modal/Popup Style */
+.modal-overlay { 
+  display: none; 
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%; 
+  background: rgba(0,0,0,0.6); 
+  backdrop-filter: blur(8px); 
+  z-index: 10000; 
+  justify-content: center; 
+  align-items: center; 
+}
+.modal-content { 
+  background: white; 
+  padding: 30px; 
+  border-radius: 20px; 
+  width: 300px; 
+  text-align: center; 
+  position: relative; 
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4); 
+  font-family: 'Hind Siliguri', sans-serif; 
+  animation: popIn 0.3s ease;
+}
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.modal-close { 
+  position: absolute; 
+  top: 15px; 
+  right: 15px; 
+  background: none; 
+  border: none; 
+  font-size: 24px; 
+  line-height: 1;
+  cursor: pointer; 
+  color: #666; 
+}
+.qr-img { 
+  width: 150px; 
+  height: 150px; 
+  margin: 15px 0; 
+  border: 4px solid #f0f2f5;
+  border-radius: 10px;
+}
+.modal-btn { 
+  width: 100%; 
+  padding: 12px; 
+  margin-top: 10px; 
+  border: none; 
+  border-radius: 10px; 
+  font-weight: 800; /* বোল্ড টেক্সট ৮০০ */
+  cursor: pointer; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  gap: 8px; 
+  font-family: 'Hind Siliguri', sans-serif; 
+  text-decoration: none; 
+  font-size: 14px; 
+  transition: 0.2s;
+}
+.btn-copy { background: #f0f2f5; color: #333; } 
+.btn-copy:active { background: #e0e0e0; transform: scale(0.98); }
+.btn-whatsapp { background: #25D366; color: white; }
+.btn-whatsapp:active { transform: scale(0.98); }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  
+  <div class="hero-card">
+    
+    <div class="hero-header">
+      <h1 class="app-title">রমজান প্ল্যানার ২০২৬</h1>
+    </div>
+
+    <div class="date-display" id="dateBar">লোডিং...</div>
+
+    <div class="hero-grid">
+      <div class="hero-item">
+        <svg class="hero-icon" viewBox="0 0 24 24" 
+     style="fill:none; stroke:var(--accent-gold); stroke-width:2; stroke-linecap:round; stroke-linejoin:round;">
+  
+  <!-- Calendar Body -->
+  <rect x="3" y="4" width="18" height="18" rx="3" ry="3"></rect>
+  
+  <!-- Top Binding Lines -->
+  <line x1="16" y1="2" x2="16" y2="6"></line>
+  <line x1="8" y1="2" x2="8" y2="6"></line>
+  
+  <!-- Divider Line -->
+  <line x1="3" y1="10" x2="21" y2="10"></line>
+  
+</svg>
+        <div class="clock-display" id="clock">--:--:--</div>
+        <div class="location-badge">রংপুর বিভাগ এর জন্য</div>
+      </div>
+      
+      <div class="divider"></div>
+
+      <div class="hero-item">
+        <svg class="hero-icon" viewBox="0 0 24 24" style="fill:none; stroke:var(--accent-gold); stroke-width:2;">
+           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <div class="roza-day" id="rozaDay">--</div>
+        <div class="phase-pill" id="phase">অপেক্ষা করুন...</div>
+      </div>
+    </div>
+
+  </div>
+  <div class="card">
+    <div class="countdown-label" id="countdownLabel">সময় বাকি</div>
+    <div id="countdown" class="countdown">--:--:--</div>
+    
+    <div class="progress-wrapper">
+      <div class="progress-container">
+        <div class="progress-bar" id="dailyProgress"></div>
+      </div>
+      <div class="progress-text" id="progressText" style="font-weight:100;">
+        তথ্য যাচাই করা হচ্ছে...
+      </div>
+    </div>
+
+    <div class="times">
+      <div class="time-box">
+<span>শেষ সেহরি</span>
+<strong id="sehriTime" 
+        style="font-weight:800; color: var(--accent-gold);">
+  --:--
+</strong>
+      </div>
+      <div class="time-box">
+        <span>আজকের ইফতার</span>
+        <strong id="iftarTime" style="font-weight:800; color: var(--accent-gold); style="font-weight:800;">--:--</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="month-section">
+    <div class="section-title">
+      <span>আলহামদুলিল্লাহ রোজা সম্পন্ন </span>
+      <span id="monthPercent">0%</span>
+    </div>
+    <div class="progress-container">
+      <div class="month-fill" id="monthFill"></div>
+    </div>
+  </div>
+
+  <div class="accordion-wrapper">
+    <button class="accordion-btn" onclick="toggleAccordion()">
+      সম্পূর্ণ রোজার ক্যালেন্ডার ক্লিক করুন
+    </button>
+    <div class="accordion-panel" id="calendarPanel">
+      <table class="cal-table">
+        <thead>
+          <tr>
+            <th>তারিখ</th>
+            <th>রোজা</th>
+            <th>সেহরি</th>
+            <th>ইফতার</th>
+          </tr>
+        </thead>
+        <tbody id="fullCalendarBody">
+          </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="calendar" id="calendar"></div>
+
+  <div class="notes" id="noteBox">
+    <span id="typewriterText"></span><span class="note-cursor"></span>
+  </div>
+
+  <div class="footer-copyright">
+    কপিরাইট : <a href="https://www.facebook.com/sdn512" target="_blank">সাদ্ বিন সাইফুল্লাহ</a>
+  </div>
+
+</div>
+
+<div class="share-container-bottom">
+    <button class="share-btn" onclick="openShareModal()">
+        <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+    </button>
+</div>
+
+<div class="modal-overlay" onclick="if(event.target===this)this.style.display='none'">
+    <div class="modal-content">
+        <button class="modal-close" onclick="this.closest('.modal-overlay').style.display='none'">×</button>
+        <h3 style="margin:0;color:#333;margin-bottom:5px;">স্ক্যান করুন</h3>
+<p style="margin:0; font-size:12px; color:#666; line-height:1.4;">
+  Ramadan planner শেয়ার করুন! অন্যদেরকে রোজার সময়সূচি দেখার সুযোগ করে দিন ☺️
+  <br>
+  ডেভলোপার: 
+  <a href="https://www.facebook.com/sdn512" target="_blank" style="
+    text-decoration:none;
+    background: linear-gradient(15deg, #FFBA00, #6D9773);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight:600;
+  ">
+    সাদ বিন সাইফুল্লাহ
+  </a>
+</p>
+        
+        <img id="qrImage" src="" class="qr-img" alt="QR">
+        
+        <button class="modal-btn btn-copy" onclick="copyLink()">📋 লিংক কপি করুন</button>
+        <a id="waLink" href="#" target="_blank" class="modal-btn btn-whatsapp">💬 WhatsApp</a>
+    </div>
+</div>
+
+<script>
+const RAMADAN_START = "2026-02-19"; 
+
+const ramadanData = [
+  {day:1, sehri:"05:15", iftar:"17:58"}, {day:2, sehri:"05:15", iftar:"17:59"},
+  {day:3, sehri:"05:14", iftar:"17:59"}, {day:4, sehri:"05:13", iftar:"18:00"},
+  {day:5, sehri:"05:12", iftar:"18:01"}, {day:6, sehri:"05:11", iftar:"18:01"},
+  {day:7, sehri:"05:11", iftar:"18:02"}, {day:8, sehri:"05:10", iftar:"18:02"},
+  {day:9, sehri:"05:09", iftar:"18:03"}, {day:10, sehri:"05:08", iftar:"18:03"},
+  {day:11, sehri:"05:07", iftar:"18:04"}, {day:12, sehri:"05:06", iftar:"18:05"},
+  {day:13, sehri:"05:05", iftar:"18:05"}, {day:14, sehri:"05:04", iftar:"18:06"},
+  {day:15, sehri:"05:03", iftar:"18:06"}, {day:16, sehri:"05:02", iftar:"18:07"},
+  {day:17, sehri:"05:01", iftar:"18:07"}, {day:18, sehri:"05:00", iftar:"18:08"},
+  {day:19, sehri:"04:59", iftar:"18:08"}, {day:20, sehri:"04:58", iftar:"18:09"},
+  {day:21, sehri:"04:57", iftar:"18:09"}, {day:22, sehri:"04:56", iftar:"18:10"},
+  {day:23, sehri:"04:55", iftar:"18:10"}, {day:24, sehri:"04:54", iftar:"18:11"},
+  {day:25, sehri:"04:53", iftar:"18:11"}, {day:26, sehri:"04:52", iftar:"18:12"},
+  {day:27, sehri:"04:51", iftar:"18:12"}, {day:28, sehri:"04:50", iftar:"18:13"},
+  {day:29, sehri:"04:49", iftar:"18:13"}, {day:30, sehri:"04:48", iftar:"18:14"}
+];
+
+const notesData = [
+ 
+  "আজকের লক্ষ্য: কমপক্ষে ১ পারা কুরআন তিলাওয়াত",
+  "আজকের আমল: বেশি বেশি ইস্তিগফার পাঠ করুন",
+  "দান করুন গোপনে, আল্লাহ উত্তম প্রতিদান দিবেন",
+  "তারাবীহ নামায নিয়মিত জামাতের সাথে আদায় করুন",
+  "রোজা শুধু ক্ষুধা নয়, চোখ ও জিহ্বারও সংযম",
+  "লাইলাতুল কদরের তালাশ করুন বিজোড় রাতে",
+  "দুস্থ প্রতিবেশীর খোঁজ নিন, ইফতার শেয়ার করুন",
+
+  "আজকের লক্ষ্য: অন্তত ১০০ বার দরুদ শরীফ পাঠ করুন",
+  "ফজর নামাজের পর কিছুক্ষণ কুরআন তিলাওয়াত করুন",
+  "আজ একটি ভালো কাজ গোপনে করুন",
+  "রাগ নিয়ন্ত্রণ করুন, ধৈর্যই মুমিনের শক্তি",
+  "আজ অন্তত একজনকে ক্ষমা করে দিন",
+  "ইফতারের আগে বেশি বেশি দোয়া করুন",
+  "আজ ৫ ওয়াক্ত নামাজ খুশু-খুযু সহ আদায় করুন",
+  "অপ্রয়োজনীয় কথা কম বলুন, জিকির বাড়ান",
+  "আজ অন্তত একটি হাদিস পড়ুন ও আমল করুন",
+  "মাতা-পিতার জন্য বিশেষ দোয়া করুন",
+  "আজকের আমল: ১০০ বার ‘সুবহানাল্লাহ’ পাঠ",
+  "গীবত থেকে সম্পূর্ণ বিরত থাকুন",
+  "আজ একটি সদকা করুন, অল্প হলেও",
+  "তাহাজ্জুদ নামাজের চেষ্টা করুন",
+  "আজ কুরআনের অর্থ বোঝার চেষ্টা করুন",
+  "নিজের ভুলের জন্য আন্তরিক তওবা করুন",
+  "আজ কারও মুখে হাসি ফোটান",
+  "দুনিয়ার চেয়ে আখিরাতকে প্রাধান্য দিন",
+  "মসজিদে গিয়ে জামাতে নামাজ পড়ুন",
+  "আজ ৩৩ বার ‘আলহামদুলিল্লাহ’ পাঠ করুন",
+  "অহংকার ত্যাগ করুন, বিনয় অবলম্বন করুন",
+  "আজ একটি ইসলামিক বই থেকে কিছু পড়ুন",
+  "আল্লাহর উপর পূর্ণ তাওয়াক্কুল রাখুন",
+  "আজ অন্তত ৫ মিনিট নিরবে জিকির করুন",
+  "পরিবারের সাথে ইফতার করুন ও দোয়া করুন",
+  "আজ ১০ বার ‘লা ইলাহা ইল্লাল্লাহ’ পাঠ",
+  "অপচয় থেকে বিরত থাকুন",
+  "আজ কারও জন্য গোপনে দোয়া করুন",
+  "কঠিন সময়েও আলহামদুলিল্লাহ বলুন",
+  "রোজাকে তাকওয়া অর্জনের মাধ্যম বানান"
+
+];
+
+let noteIndex = 0;
+let typingTimeout = null; // গ্লোবাল ভেরিয়েবল টাইপিং কন্ট্রোল করার জন্য
+
+function toBengaliNum(n) {
+  const bnNums = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  return n.toString().replace(/\d/g, x => bnNums[x]);
+}
+
+function to12HourFormat(time24) {
+  let [h, m] = time24.split(':');
+  let hour = parseInt(h);
+  if (hour > 12) hour = hour - 12;
+  else if (hour === 0) hour = 12;
+  let hourStr = hour < 10 ? '0' + hour : hour;
+  return toBengaliNum(hourStr + ':' + m);
+}
+
+function updateClock() {
+  const now = new Date();
+  
+  // ঘড়ি আপডেট (১২ ঘণ্টা ফরম্যাট + AM/PM)
+  const timeString = now.toLocaleTimeString("bn-BD", {
+    hour: '2-digit', 
+    minute: '2-digit', 
+    second: '2-digit',
+    hour12: true
+  });
+  document.getElementById("clock").innerText = timeString;
+  
+  // তারিখ আপডেট
+  const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+  document.getElementById("dateBar").innerText = now.toLocaleDateString("bn-BD", options);
+
+  calculateRamadanLogic(now);
+}
+
+function calculateRamadanLogic(now) {
+  const start = new Date(RAMADAN_START);
+  start.setHours(0,0,0,0);
+  
+  const today = new Date(now);
+  today.setHours(0,0,0,0);
+  
+  const diffTime = today - start;
+  let currentDay = Math.ceil(diffTime / (1000 * 60 * 60 * 24)) + 1;
+
+  if (currentDay < 1) currentDay = 1; 
+  if (currentDay > 30) currentDay = 30; 
+
+  updateUI(currentDay, now);
+  // Highlight Current Day in Table (Called here to ensure sync)
+  highlightCurrentRowInTable(currentDay);
+}
+
+function updateUI(day, now) {
+  document.getElementById("rozaDay").innerText = toBengaliNum(day) + " তম রোজা";
+  
+  let phaseText = "";
+  if(day <= 10) phaseText = "রহমতের " + toBengaliNum(day) + " দিন";
+  else if(day <= 20) phaseText = "মাগফিরাতের " + toBengaliNum(day-10) + " দিন";
+  else phaseText = "নাজাতের " + toBengaliNum(day-20) + " দিন";
+  document.getElementById("phase").innerText = phaseText;
+
+  // মাসিক প্রোগ্রেস
+  const monthPercent = (day / 30) * 100;
+  document.getElementById("monthFill").style.width = monthPercent + "%";
+  document.getElementById("monthPercent").innerText = toBengaliNum(Math.round(monthPercent)) + "%";
+
+  renderCalendar(day);
+
+  const todayData = ramadanData[day - 1] || ramadanData[29]; 
+  
+  const sehriTime = new Date(now.toDateString() + " " + todayData.sehri);
+  const iftarTime = new Date(now.toDateString() + " " + todayData.iftar);
+  
+  document.getElementById("sehriTime").innerText = to12HourFormat(todayData.sehri);
+  document.getElementById("iftarTime").innerText = to12HourFormat(todayData.iftar);
+
+  let targetTime, labelText, progressPercent = 0, progressTextDisplay = "";
+
+  if (now < sehriTime) {
+    // সেহরির আগে
+    targetTime = sehriTime;
+    labelText = "সেহরির বাকি";
+    document.getElementById("countdown").style.color = "#F2C94C"; 
+    progressPercent = 0;
+    progressTextDisplay = "রোজা শুরু হতে অপেক্ষা...";
+
+  } else if (now >= sehriTime && now < iftarTime) {
+    // রোজা চলাকালীন (সেহরি থেকে ইফতার)
+    targetTime = iftarTime;
+    labelText = "ইফতারের সময় হইতে বাকি";
+    document.getElementById("countdown").style.color = "#27ae60"; 
+    
+    // প্রোগ্রেস ক্যালকুলেশন
+    const totalDuration = iftarTime - sehriTime;
+    const elapsed = now - sehriTime;
+    progressPercent = (elapsed / totalDuration) * 100;
+    
+    // টেক্সট আপডেট
+    const pFixed = Math.floor(progressPercent);
+    progressTextDisplay = `আজকের রোজা আপনি (${toBengaliNum(pFixed)}%) কম্পলিট করেছেন`;
+
+  } else {
+    // ইফতারের পরে
+    labelText = "পরবর্তী সেহরি";
+    targetTime = new Date(sehriTime);
+    targetTime.setDate(targetTime.getDate() + 1); 
+    document.getElementById("countdown").style.color = "#ffffff";
+    
+    // প্রোগ্রেস ১০০% এবং টেক্সট
+    progressPercent = 100;
+    progressTextDisplay = "আলহামদুলিল্লাহ, আজকের রোজা সম্পন্ন হয়েছে";
+  }
+
+  // কাউন্টডাউন আপডেট
+  const diff = targetTime - now;
+  const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const m = Math.floor((diff / (1000 * 60)) % 60);
+  const s = Math.floor((diff / 1000) % 60);
+  
+  document.getElementById("countdown").innerText = 
+    `${toBengaliNum(h)}:${toBengaliNum(m < 10 ? '0'+m : m)}:${toBengaliNum(s < 10 ? '0'+s : s)}`;
+  document.getElementById("countdownLabel").innerText = labelText;
+  
+  // প্রোগ্রেস বার এবং টেক্সট সেট
+  document.getElementById("dailyProgress").style.width = progressPercent + "%";
+  document.getElementById("progressText").innerText = progressTextDisplay;
+}
+
+function renderCalendar(currentDay) {
+  const cal = document.getElementById("calendar");
+  if(cal.childElementCount === 30) {
+     const boxes = cal.children;
+     for(let i=0; i<30; i++) {
+        boxes[i].className = "day-box"; 
+        if(i+1 < currentDay) boxes[i].classList.add("passed");
+        if(i+1 === currentDay) boxes[i].classList.add("active");
+     }
+     return;
+  }
+
+  cal.innerHTML = "";
+  for(let i = 1; i <= 30; i++) {
+    const div = document.createElement("div");
+    div.className = "day-box";
+    if(i < currentDay) div.classList.add("passed");
+    if(i === currentDay) div.classList.add("active");
+    div.innerText = toBengaliNum(i);
+    cal.appendChild(div);
+  }
+}
+
+// ================= Accordion & Table Logic (UPDATED) =================
+function toggleAccordion() {
+  const btn = document.querySelector('.accordion-btn');
+  const panel = document.getElementById('calendarPanel');
+  
+  btn.classList.toggle('active');
+  
+  if (panel.style.maxHeight) {
+    panel.style.maxHeight = null;
+  } else {
+    panel.style.maxHeight = panel.scrollHeight + "px";
+  }
+}
+
+function generateFullCalendar() {
+  const tableBody = document.getElementById('fullCalendarBody');
+  const startDate = new Date(RAMADAN_START);
+  
+  tableBody.innerHTML = ""; // Clear existing
+
+  ramadanData.forEach((data, index) => {
+    // Calculate Date
+    let rowDate = new Date(startDate);
+    rowDate.setDate(startDate.getDate() + index);
+    
+    // Format Date (e.g. 01 Feb)
+    const dateStr = rowDate.toLocaleDateString('bn-BD', { day: 'numeric', month: 'long' });
+    
+    const tr = document.createElement('tr');
+    tr.id = `row-day-${data.day}`;
+
+    // Apply 10-10-10 Color Logic
+    if (data.day <= 10) {
+        tr.classList.add('row-phase-odd'); // ১ম ১০ দিন
+    } else if (data.day <= 20) {
+        tr.classList.add('row-phase-even'); // ২য় ১০ দিন
+    } else {
+        tr.classList.add('row-phase-odd'); // ৩য় ১০ দিন (১ম এর মত)
+    }
+    
+    // Date (Light Font 100)
+    const tdDate = document.createElement('td');
+    tdDate.innerText = dateStr;
+    tr.appendChild(tdDate);
+    
+    // Roza No (Light Font 100)
+    const tdRoza = document.createElement('td');
+    tdRoza.innerText = toBengaliNum(data.day);
+    tr.appendChild(tdRoza);
+    
+    // Sehri (Bold Font 800)
+    const tdSehri = document.createElement('td');
+    tdSehri.innerText = to12HourFormat(data.sehri);
+    tdSehri.classList.add('time-bold');
+    tr.appendChild(tdSehri);
+    
+    // Iftar (Bold Font 800)
+    const tdIftar = document.createElement('td');
+    tdIftar.innerText = to12HourFormat(data.iftar);
+    tdIftar.classList.add('time-bold');
+    tr.appendChild(tdIftar);
+    
+    tableBody.appendChild(tr);
+  });
+}
+
+function highlightCurrentRowInTable(currentDay) {
+  // Remove existing highlight
+  const prev = document.querySelector('.current-day-row');
+  if(prev) prev.classList.remove('current-day-row');
+  
+  // Add new highlight
+  const currentRow = document.getElementById(`row-day-${currentDay}`);
+  if(currentRow) {
+    currentRow.classList.add('current-day-row');
+  }
+}
+
+// Generate the table on load
+generateFullCalendar();
+// ================= End Accordion Logic =================
+
+// ================= উন্নত নোট এনিমেশন (ফিক্সড) =================
+function typeWriter(text, elementId, speed = 50) {
+  // আগের টাইপিং থামাই
+  if(typingTimeout) clearTimeout(typingTimeout);
+  
+  let i = 0;
+  const element = document.getElementById(elementId);
+  element.innerHTML = ""; // ক্লিয়ার করি
+  
+  function type() {
+    if (i < text.length) {
+      element.innerHTML += text.charAt(i);
+      i++;
+      typingTimeout = setTimeout(type, speed);
+    }
+  }
+  type();
+}
+
+function noteSlider() {
+  const box = document.getElementById("noteBox");
+  const textElemId = "typewriterText";
+  
+  // প্রথমে ফেড আউট করি
+  box.style.opacity = '0';
+  box.style.transform = 'translateY(10px)';
+  
+  setTimeout(() => {
+    // টেক্সট বদলাই এবং ফেড ইন করি
+    const currentNote = notesData[noteIndex];
+    
+    // আগের টাইপিং ক্লিয়ার করে দিই যাতে ওভারল্যাপ না হয়
+    document.getElementById(textElemId).innerHTML = "";
+    
+    box.style.opacity = '1';
+    box.style.transform = 'translateY(0)';
+    
+    // টাইপিং শুরু করি
+    typeWriter(currentNote, textElemId, 40);
+    
+    // ইনডেক্স বাড়াই
+    noteIndex = (noteIndex + 1) % notesData.length;
+  }, 500);
+}
+
+// শেয়ার বাটন এবং মোডাল লজিক
+function openShareModal() {
+  const currentUrl = window.location.href; 
+  const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(currentUrl)}&color=006a4e`;
+  document.getElementById('qrImage').src = qrUrl;
+  document.getElementById('waLink').href = `https://wa.me/?text=${encodeURIComponent("২০২৬ রমজান প্ল্যানারটি দেখুন: " + currentUrl)} এই রমজানের,ইফতার, সেহরি এর সময়সূচি আপনার হাতেই গোছানো রাখুন ✅  `;
+  document.querySelector('.modal-overlay').style.display='flex';
+}
+
+function copyLink() {
+  const currentUrl = window.location.href;
+  navigator.clipboard.writeText(currentUrl).then(() => {
+    const btn = document.querySelector('.btn-copy');
+    const originalText = btn.innerHTML;
+    btn.innerHTML = 'কপি হয়েছে! ✅';
+    btn.style.background = '#d4edda';
+    setTimeout(() => {
+      btn.innerHTML = originalText;
+      btn.style.background = '#f0f2f5';
+    }, 2000);
+  });
+}
+
+setInterval(updateClock, 1000);
+updateClock(); 
+
+// প্রথমবার কল করি
+noteSlider();
+// এরপর প্রতি ৮ সেকেন্ড পর পর কল হবে
+setInterval(noteSlider, 8000);
+
+</script>
+</body>
+</html>
